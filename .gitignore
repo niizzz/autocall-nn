@@ -1,0 +1,19 @@
+# Bloomberg data: terminal licence forbids redistribution. Only derived outputs are published
+# (calibrated parameters in app/presets.json, trained weights in app/model.npz).
+data/raw/
+data/market/*.csv
+data/training/*.npz
+docs/Bloomberg_Data_Guide.pdf
+docs/bloomberg_guide.html
+docs/figures/calib_*.png
+
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.pt
+
+# Internal working notes and oral material (not part of the published object)
+SPECS_COMPLIANCE.md
+BLOOMBERG_CHECKLIST.md
+docs/presentation/
