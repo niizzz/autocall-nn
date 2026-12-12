@@ -5,9 +5,9 @@
 A 2-year Phoenix note (quarterly memory coupon, autocall, capital-protection barrier) is normally priced by Monte
 Carlo: seconds to minutes per quote, and noisy. This project trains a neural network on 131,072 GPU Monte Carlo
 prices from a Heston model calibrated to the Bloomberg SX5E volatility surface. The network then quotes the fair
-coupon in ~1 ms, more accurately than the Monte Carlo that generated its training data.
+coupon in under a millisecond (0.07 ms, ~6,500x faster than a 40k-path Monte Carlo), more accurately than the Monte Carlo that generated its training data.
 
-**Live app:** _link added after deployment_
+**Live app:** https://phoenix-autocall-quoter.streamlit.app
 
 ## How it works
 
