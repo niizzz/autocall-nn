@@ -1,0 +1,112 @@
+[
+  {
+    "isin": "DE000KJ2UUP6",
+    "name": "Citi Memory Express",
+    "strike": "May 2024",
+    "r": 0.0305,
+    "coupon_pa": 5.5,
+    "pv": 99.60456901216506,
+    "take": 0.395430987834942,
+    "c_fair": 5.791274641009407,
+    "note": "9 autocall levels on 12 quarterly dates: assumed callable from Q4; barrier on daily closes"
+  },
+  {
+    "isin": "DE000VD1EDX5",
+    "name": "Vontobel Memory Express",
+    "strike": "Apr 2024",
+    "r": 0.0305,
+    "coupon_pa": 4.7,
+    "pv": 99.18882837336602,
+    "take": 0.8111716266339783,
+    "c_fair": 5.201661793523372,
+    "note": "47 EUR per 1,000 per year; 2027 level assumed 90%; barrier type not stated (European assumed)"
+  },
+  {
+    "isin": "XS2770643323",
+    "name": "Citi Memory Express (airbag)",
+    "strike": "Sep 2024",
+    "r": 0.0305,
+    "coupon_pa": 5.5,
+    "pv": 99.99556663793113,
+    "take": 0.004433362068866131,
+    "c_fair": 5.503037485053831,
+    "note": "'Airbag/Basispreis 75%': loss measured from 75%"
+  },
+  {
+    "isin": "XS2872773697",
+    "name": "Citi Memory Express",
+    "strike": "Nov 2024",
+    "r": 0.0305,
+    "coupon_pa": 5.3,
+    "pv": 97.88560380838908,
+    "take": 2.114396191610922,
+    "c_fair": 6.748662827473368,
+    "note": "Basispreis not shown: priced with 1:1 loss from 100% (airbag variant below)"
+  },
+  {
+    "isin": "XS2872773697",
+    "name": "Citi Memory Express (if airbag)",
+    "strike": "Nov 2024",
+    "r": 0.0305,
+    "coupon_pa": 5.3,
+    "pv": 99.70365658798546,
+    "take": 0.2963434120145365,
+    "c_fair": 5.503037485053831,
+    "note": "same product, assuming the same 75% airbag as XS2770643323"
+  },
+  {
+    "isin": "DE000KJ2UUP6",
+    "name": "Citi Memory Express",
+    "strike": "May 2024",
+    "r": 0.023,
+    "coupon_pa": 5.5,
+    "pv": 100.37759743583202,
+    "take": -0.37759743583201555,
+    "c_fair": 5.228919167652097,
+    "note": "9 autocall levels on 12 quarterly dates: assumed callable from Q4; barrier on daily closes"
+  },
+  {
+    "isin": "DE000VD1EDX5",
+    "name": "Vontobel Memory Express",
+    "strike": "Apr 2024",
+    "r": 0.023,
+    "coupon_pa": 4.7,
+    "pv": 100.15150215020874,
+    "take": -0.15150215020874214,
+    "c_fair": 4.609721596133337,
+    "note": "47 EUR per 1,000 per year; 2027 level assumed 90%; barrier type not stated (European assumed)"
+  },
+  {
+    "isin": "XS2770643323",
+    "name": "Citi Memory Express (airbag)",
+    "strike": "Sep 2024",
+    "r": 0.023,
+    "coupon_pa": 5.5,
+    "pv": 100.96000151320905,
+    "take": -0.9600015132090505,
+    "c_fair": 4.8598270177605345,
+    "note": "'Airbag/Basispreis 75%': loss measured from 75%"
+  },
+  {
+    "isin": "XS2872773697",
+    "name": "Citi Memory Express",
+    "strike": "Nov 2024",
+    "r": 0.023,
+    "coupon_pa": 5.3,
+    "pv": 98.55831151719313,
+    "take": 1.4416884828068675,
+    "c_fair": 6.261383917420747,
+    "note": "Basispreis not shown: priced with 1:1 loss from 100% (airbag variant below)"
+  },
+  {
+    "isin": "XS2872773697",
+    "name": "Citi Memory Express (if airbag)",
+    "strike": "Nov 2024",
+    "r": 0.023,
+    "coupon_pa": 5.3,
+    "pv": 100.66008210397352,
+    "take": -0.6600821039735223,
+    "c_fair": 4.8598270177605345,
+    "note": "same product, assuming the same 75% airbag as XS2770643323"
+  }
+]
